@@ -2,6 +2,14 @@
 
 Équipe **DIMI - IA**, hackathon MindShift 3.0 (GDSC ENET'Com, IIT Sfax, décembre 2026).
 
+<p align="center">
+  <img src="docs/images/dimi-suggestion.jpg" width="38%" alt="Carte de suggestion : un modèle plus sobre proposé avant l'envoi du prompt">
+  &nbsp;&nbsp;
+  <img src="docs/images/dimi-popup.jpg" width="38%" alt="Popup de l'extension : bilan de la semaine en CO₂, énergie et eau">
+  <br>
+  <em>À gauche : la suggestion avant l'envoi d'un prompt. À droite : le bilan de la semaine.</em>
+</p>
+
 ## Le problème
 
 Beaucoup de demandes sont envoyées à des modèles de langage plus gourmands que nécessaire.
